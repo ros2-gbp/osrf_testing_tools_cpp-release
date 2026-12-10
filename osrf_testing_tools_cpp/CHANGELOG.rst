@@ -2,14 +2,11 @@
 Changelog for package osrf_testing_tools_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.4.0 (2026-12-10)
+2.3.2 (2026-12-10)
 ------------------
-* Enable the memory tools preload on aarch64 (`#103 <https://github.com/osrf/osrf_testing_tools_cpp/issues/103>`_)
-* Fix StaticAllocator bounds check and reallocate(nullptr) (`#101 <https://github.com/osrf/osrf_testing_tools_cpp/issues/101>`_)
-* Include <stdexcept> and <type_traits> on all platforms (`#100 <https://github.com/osrf/osrf_testing_tools_cpp/issues/100>`_)
-* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#99 <https://github.com/osrf/osrf_testing_tools_cpp/issues/99>`_)
-* removed unused include (`#98 <https://github.com/osrf/osrf_testing_tools_cpp/issues/98>`_)
-* Contributors: Alejandro Hernández Cordero, Chris Lalancette, Michael Carroll
+* Include ``<stdexcept>`` and ``<type_traits>`` on all platforms (`#100 <https://github.com/osrf/osrf_testing_tools_cpp/issues/100>`_) (`#102 <https://github.com/osrf/osrf_testing_tools_cpp/issues/102>`_)
+* Fix ``StaticAllocator`` bounds check and ``reallocate(nullptr)`` (`#101 <https://github.com/osrf/osrf_testing_tools_cpp/issues/101>`_) (`#104 <https://github.com/osrf/osrf_testing_tools_cpp/issues/104>`_)
+* Contributors: Chris Lalancette, Claude Opus 5.5
 
 2.3.1 (2026-04-30)
 ------------------
